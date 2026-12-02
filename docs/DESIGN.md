@@ -41,7 +41,7 @@ app layout that uses the elements where they have a job.
 **Logo.** At the user's request (2026-12-02) the round 松櫻祭 festival logo (with the squirrel)
 is the header emblem, favicon (`public/icons/logo.png`, circle-masked) and apple-touch icon,
 replacing the NCU emblem and the drawn sakura mark. The share thumbnail (`public/og.png`,
-rendered once, not built at deploy) still carries the NCU emblem. The squirrel is otherwise
+rendered once, not built at deploy) carries it too (2026-12-02), inside the yellow ring. The squirrel is otherwise
 not used in the game (removed 2026-11-26).
 
 ## Design direction

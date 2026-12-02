@@ -8,7 +8,7 @@ import {
   SealCheckIcon,
   WifiSlashIcon,
 } from '../components/icons';
-import { BloomMark, Cloud, StarMark } from '../components/motifs';
+import { Cloud, StarMark } from '../components/motifs';
 import { websiteHref } from '../data/deployment';
 import { poster } from '../data/poster-copy';
 import { useAccount } from '../game/api';
@@ -26,7 +26,7 @@ export default function App() {
       </a>
       <header className="app-header">
         <Link className="brand" to="/" aria-label="松櫻祭 集章冊">
-          <BloomMark className="brand-emblem" />
+          <img className="brand-emblem" src="/icons/logo.png" alt="" width={40} height={40} />
           <span className="display brand-word">{poster.wordmark}</span>
         </Link>
         <nav aria-label="遊戲導覽" className="app-nav">
